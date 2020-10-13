@@ -10,8 +10,8 @@ The government of Russia is a full republic, with there being 3 branches, the Ho
 The Era of the ??? was an Era that began on September 24th. During this time the Hoyenah (leader of the nation) was player SouthBaltimore and the 3 chiefs were, LoganCreeper50, Pengwen_828, and Weespook.
 
 While the community wasn't officially on the server till October, 4th, the community still played on the server. The towns that would join the nation this month would be, Tallinn (9/24), Rostov-On-Don (9/24), Winterhold (9/24), Tokyo (9/24)and Riga (9/29)
-### Era of the ??? (October 2020)
-The Era of the ??? saw _TheBear1234_ be elected as Hoyenah and the 3 chiefs, Fleoof, Jonatahn_H and Weespook be elected.
+### Era of the Kazoo (October 2020)
+The Era of the Kazoo saw _TheBear1234_ be elected as Hoyenah and the 3 chiefs, Fleoof, Jonatahn_H and Weespook be elected.
 
 The month would start of with Weespook resigning on October 3rd, this would see Taosol moved up to the 3rd chief position to take their place.
 
